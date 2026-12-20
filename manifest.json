@@ -1,0 +1,24 @@
+{
+ "name": "Bảng việc tốt của bé",
+ "short_name": "Việc tốt",
+ "lang": "vi",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#8fd4ff",
+ "theme_color": "#8fd4ff",
+ "icons": [
+  {
+   "src": "icon.png?v=2",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-android.png?v=2",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
